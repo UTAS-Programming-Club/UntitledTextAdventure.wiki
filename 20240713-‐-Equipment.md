@@ -16,7 +16,7 @@ at the number of items per slot(9 currently) until a valid item
 item that is not at start of that slots block in the unlocked equipment
 array, the current item index will need to wrap around in order for the
 player to be shown all items.
-<https://www.desmos.com/calculator/8nqlvpzjjd>
+<https://www.desmos.com/calculator/bl5dwjvcxn>
 
   
 
