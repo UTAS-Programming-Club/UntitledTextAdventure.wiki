@@ -1,3 +1,3 @@
   * [Home](https://github.com/UTAS-Programming-Club/UntitledTextAdventure/wiki/Home)
   * [Saturday Sessions](https://github.com/UTAS-Programming-Club/UntitledTextAdventure/wiki/Saturday-Sessions)
-    * [20240713 - Equipment](https://github.com/UTAS-Programming-Club/UntitledTextAdventure/wiki/Saturday-Sessions/20240713---Equipment)
+    * [20240713 - Equipment](https://github.com/UTAS-Programming-Club/UntitledTextAdventure/wiki/20240713---Equipment)
