@@ -1,5 +1,0 @@
-This is a test.
-
-h1. Hi
-
-<span class="math">\sin(3\frac{x^{2}}{2})</span>
