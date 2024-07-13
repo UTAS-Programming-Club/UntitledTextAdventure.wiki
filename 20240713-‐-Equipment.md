@@ -25,7 +25,7 @@ Example c like code, expect some issues:
 ``` c
 // In either game.h or types.in.h
 #define EquippedItemsSlots 7 // Number of slots
-#deifne EquipmentSlotItems 9 // Number of items per slot
+#define EquipmentSlotItems 9 // Number of items per slot
 
 
 // In game.h
