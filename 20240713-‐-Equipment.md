@@ -25,7 +25,7 @@ Example c like code, expect some issues:
 ``` c
 // In either game.h or types.in.h
 #define EquippedItemsSlots 7 // Number of slots
-#define EquipmentSlotItems 9 // Number of items per slot
+#deifne EquipmentSlotItems 9 // Number of items per slot
 
 
 // In game.h
@@ -45,10 +45,10 @@ struct GameInfo {
 
 
 // In HandleGameInput in game.c
-EquipmentID curID = state->playerInfo.equippedItems[button.equipmentSlot].id;
+EquipmentID curID = state->playerInfo.equippedItems[button.equipmentSlot].id + 1;
 EquipmentID minID = EquipmentSlotItems * (curID / EquipmentSlotItems);
 EquipmentID maxID = minID + EquipmentSlotItems;
-for (uint_fast8_t slotsChecked = 0; i < EquipmentSlotsCount; ++i) {
+for (uint_fast8_t slotsChecked = 0; i < EquipmentSlotsCount; ++i, ++curID) {
   if (curID == maxID) {
     curID = minID;
   }
@@ -57,8 +57,7 @@ for (uint_fast8_t slotsChecked = 0; i < EquipmentSlotsCount; ++i) {
      continue;
   }
 
-  state->playerInfo.equippedItems[button.equipmentSlot] = info->equipment[curID];
+  state->playerInfo.equippedItems[button.equipmentSlot] = info->equipment + curID;
   break;
 }
-
 ```
