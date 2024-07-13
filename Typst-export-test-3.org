@@ -1,0 +1,5 @@
+This is a test.
+
+​#heading("Hi")
+
+$ sin(3x^2/2) $
