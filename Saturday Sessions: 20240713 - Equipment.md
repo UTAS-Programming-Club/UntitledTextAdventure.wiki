@@ -56,12 +56,10 @@ for (uint_fast8_t slotsChecked = 0; i < EquipmentSlotsCount; ++i, ++curID) {
 
 minID and maxID define the range of allowed values for each equipment slots as:
 
-``` 00
--08: helmet
-09-17: shirt
-18-26: gloves
-27-35: pants
-36-44: boots
-45-53: left hand weapon
-54-62: right hand weapon
-```
+    00-08: helmet
+    09-17: shirt
+    18-26: gloves
+    27-35: pants
+    36-44: boots
+    45-53: left hand weapon
+    54-62: right hand weapon
