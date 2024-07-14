@@ -1,5 +1,5 @@
 Cam started working on equipment inventory during this session.
-It does not appear to have been pushed to his branch yet.
+It does not appear to have been pushed to his branch yet. (I haven’t worked it out yet lol)
 
   
 
@@ -52,4 +52,16 @@ for (uint_fast8_t slotsChecked = 0; i < EquipmentSlotsCount; ++i, ++curID) {
   UpdateStats(state);
   break;
 }
+```
+
+minID and maxID define the range of allowed values for each equipment slots as:
+
+``` 00
+-08: helmet
+09-17: shirt
+18-26: gloves
+27-35: pants
+36-44: boots
+45-53: left hand weapon
+54-62: right hand weapon
 ```
