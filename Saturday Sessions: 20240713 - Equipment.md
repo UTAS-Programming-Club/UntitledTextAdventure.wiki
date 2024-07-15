@@ -39,7 +39,7 @@ struct GameInfo {
 EquipmentID curID = state->playerInfo.equippedItems[button.equipmentSlot].id + 1;
 EquipmentID minID = EquipmentSlotItems * (curID / EquipmentSlotItems);
 EquipmentID maxID = minID + EquipmentSlotItems;
-for (uint_fast8_t slotsChecked = 0; i < Equipm7*entSlotsCount; ++i, ++curID) {
+for (uint_fast8_t slotsChecked = 0; i < EquipmentSlotsCount; ++i, ++curID) {
   if (curID == maxID) {
     curID = minID;
   }
