@@ -11,7 +11,7 @@ JSON_ENUM_START(InputOutcome)
   JSON_ENUM_ITEM(InvalidInputOutcome,      0)
   ...
   JSON_ENUM_ITEM(GameOpenChestOutcome,     10)
-             <--- Your room outcome with following ID here (would be 11 in this case)
+             // <--- Your room outcome with following ID here (would be 11 in this case)
 JSON_ENUM_END
 ```
 
@@ -24,7 +24,7 @@ JSON_ENUM_END
 JSON_ENUM_START(RoomType)
   JSON_ENUM_ITEM(EmptyRoomType,          0)
   ...
-              <--- Your room type name with ID here
+              // <--- Your room type name with ID here
   JSON_ENUM_ITEM(InvalidRoomType,      255)
 JSON_ENUM_END
 ```
@@ -45,7 +45,7 @@ JSON_ENUM_END
           "title": "Open Chest",
           "outcome": GameOpenChestOutcome
         },
-          <--- Your game button with title, outcome and possibly extra data here
+          // <--- Your game button with title, outcome and possibly extra data here
         ...
       }
     },
@@ -74,8 +74,8 @@ JSON_ENUM_END
         "position": [1, 3],
         "description": "A room with a chest lays before you",
         "itemContainedID": 11
-      }, <--- Add comma
-         <--- Your game room with type, position and possibly extra data here
+      }, // <--- Add comma
+         // <--- Your game room with type, position and possibly extra data here
     ]
     ...
   },
@@ -97,7 +97,7 @@ static bool CreateGameScreen(const struct GameInfo *info, struct GameState *stat
       case GameOpenChestOutcome:
         state->inputs[i].visible = *pOpenedChest == 0 && state->roomInfo->type == CustomChestRoomType;
         break;
-           <--- Your button visibility check here
+           // <--- Your button visibility check here
       default:
         break;
     }
@@ -131,7 +131,7 @@ enum InputOutcome HandleGameInput(const struct GameInfo *info, struct GameState 
         *pOpenedChest = 1;
         
         return GetNextOutputOutcome;
-            <--- Your button outcome code here
+            // <--- Your button outcome code here
       ...
     }
   ...
