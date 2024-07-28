@@ -39,7 +39,7 @@ Once they get type 3 they can go back and get the early game version of the othe
 
 6.  Early-mid double handed sword
 
-7.  End game double handed swords
+7.  End game double handed sword
 
 8.  Early magic type 1
 
