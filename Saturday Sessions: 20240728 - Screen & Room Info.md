@@ -33,7 +33,7 @@ JSON_ENUM_END
 
 3.  Head to “GameData.in.json” and look for the `GameCustomScreenCode` section of the file. Add your new option players that will be able to select in your room here. The `title` field is the option players will see while the `outcome` is the function that will be run when it is selected. Some buttons have more fields containing extra information that the backend needs to handle that outcome as well.``
 
-``` json
+``` js
 "screens": [
     ...
     {
@@ -57,7 +57,7 @@ JSON_ENUM_END
 
 4.  Below that, look for the `rooms` section of the json where information about rooms is stored. Add your room here, giving it the room type variable you created earlier, the position in which you want it to appear (x,y coords) and any extra data you want to include below.
 
-``` json
+``` js
 "rooms": {
     ...
     "roomsArray": [
