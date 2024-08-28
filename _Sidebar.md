@@ -5,4 +5,5 @@
   * Saturday Sessions
     * [20240803 - Combat](https://github.com/UTAS-Programming-Club/UntitledTextAdventure/wiki/Saturday-Sessions%3A-20240803---Combat)
     * [20240728 - Screen & Room Info](https://github.com/UTAS-Programming-Club/UntitledTextAdventure/wiki/Saturday-Sessions%3A-20240728---Screen-&-Room-Info)
+    * [20240825 - Combat Text](https://github.com/UTAS-Programming-Club/UntitledTextAdventure/wiki/Saturday-Sessions%3A-20240825---Combat-Text)
     * [20240713 - Equipment](https://github.com/UTAS-Programming-Club/UntitledTextAdventure/wiki/Saturday-Sessions%3A-20240713---Equipment)
