@@ -1,5 +1,7 @@
 Yes, not from an actual Saturday session(also a Sunday), but whatever.
 
+Basic combat log idea:
+
     base: hit you with their sword
 
     no dodge, no absorb: BASE
@@ -10,6 +12,8 @@ Yes, not from an actual Saturday session(also a Sunday), but whatever.
     partial dodge, partial absorb: BASE, you tried to dodge but where still hit with your armor also softening the blow
 
   
+
+Rough implementation order with example:
 
     Min agility: 20
     Max agility: 35
@@ -32,6 +36,8 @@ Yes, not from an actual Saturday session(also a Sunday), but whatever.
     dodgedDamage = -18
 
   
+
+Same but for magic attacks:
 
     no dodge, no absorb:           Enemy 1 launched a fireball at you.
     partial dodge, no absorb:      Enemy 1 launched a fireball at you, you tried to dodge it but were still hit.
