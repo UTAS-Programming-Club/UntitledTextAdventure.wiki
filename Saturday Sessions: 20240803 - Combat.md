@@ -1,4 +1,4 @@
-![](../Images/camimage.png)
+![](https://raw.githubusercontent.com/UTAS-Programming-Club/UntitledTextAdventure/images/Images/camimage.png)
 
     You find yourself surrounded.
 
