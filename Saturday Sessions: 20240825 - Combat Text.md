@@ -37,6 +37,22 @@ Rough implementation order with example:
 
   
 
+Current reports for physical attacks given different cases:
+
+    no dodge, no absorb:           Enemy 1 attacked you with their sword.
+    partial dodge, no absorb:      Enemy 1 attacked you with their sword, you tried to dodge but were still hit.
+    full dodge, no absorb:         Enemy 1 tried to attacked you with their sword but missed.
+
+    no dodge, partial absorb:      Enemy 1 attacked you with their sword but your armour softened the blow.
+    partial dodge, partial absorb: Enemy 1 attacked you with their sword, you tried to dodge but were still hit with your armour softening the blow.
+    full dodge, partial absorb:    Enemy 1 tried to attacked you with their sword but missed.
+
+    no dodge, full absorb:         Enemy 1 attacked you with their sword but your armour absorbed the impact.
+    partial dodge, full absorb:    Enemy 1 attacked you with their sword but your armour absorbed the impact.
+    full dodge, full absorb:       Enemy 1 tried to attacked you with their sword but missed.
+
+  
+
 Same but for magic attacks:
 
     no dodge, no absorb:           Enemy 1 launched a fireball at you.

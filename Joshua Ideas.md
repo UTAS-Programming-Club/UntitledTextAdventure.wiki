@@ -90,3 +90,12 @@ So rough ordering:
 14. Fist & end game sword & end game double-handed sword & first two of end game magic type 1/2/3, last still at early-mid for 1/2 and mid for 3 \[4 -\> 5: 0, 5, 7, 1x(10/11/12), 2x(13/14/15)\]
 
 15. Fist & end game sword & end double handed sword & all three of end game magic type 1/2/3 \[(10/11/12) -\> (13/14/15): 0, 5, 7, 13, 14, 15\]
+
+8, 10, 13: fire
+9, 11, 14: ice
+12, 15: electricity
+
+8/9: 1/2x against wrong type, 1x against neutral, 2x against right type
+10/11: 1x against wrong type, 2x against neutral, 4x against right type
+12: 3/2x against wrong type, 3x against neutral, 6x against right type
+13+: 2x against wrong type, 4x against neutral, 8x against right type
