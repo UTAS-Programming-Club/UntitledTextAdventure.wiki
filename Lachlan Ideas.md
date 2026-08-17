@@ -1,34 +1,36 @@
-# Story:
+# Story/Notes:
 
-Unnamed Adventurer (you) awaken/s in an unknown dungeon (you’re probably dead and in the afterlife?)
+Unnamed Adventurer (you) awaken/s in an unknown dungeon (you’re probably dead and in the afterlife?). Escape by reaching the deepest part of the dungeon (or Hell?).  
+Preferably ditch sticking to the hell idea, but currently no replacement so remains as placeholder. Keep the nine themed floors structure.  
+Rogue-like?  
+Could have an over-world that you escape to and can explore with acquired gear?  
+Would like to change boss names to be less overtly stolen from mythology.
 
   
 
 # Map:
 
-9 floor labyrinth, multiple rooms per floor (Iluka summary):
+Nine floor labyrinth, multiple rooms per floor (Iluka summary):
 
-- Skeleton theme
+- Skeleton themed (Graveyard? Wheat-field?)
 
-- Snake (and hammers guy?) theme
+- Snake (and hammers guy?), windy (Theme: everything is alive..?)
 
-- Cerberus??
+- Cerberus, rain/flood (Theme: Water?)
 
-- Gold, mimics, giants, boss Pluto (on horse/not on horse forms?)
+- Mimics, giants, boss Pluto (Theme: Gold/Wealth?)
 
-- Medusa, eels, sinking underwater??
+- Medusa, eels, sinking underwater?? (Theme: being watched?)
 
-- Clocks, Khronos, Saturn
+- Clocks, Chronos, Saturn (Theme: Time)
 
-- FIRE(?), Minotaur, Chimera, Flying Weapons (Aegislash)??
+- Fire(?), Minotaur, Chimera, Flying Weapons (Theme: a Labyrinth)
 
 - ??
 
 - I’d assume basically just Satan
 
-Minotaur chases you between rooms until you make it to next or previous floor?
-
-## Dante’s Nine Circles of Hell (reference):
+### Dante’s Nine Circles of Hell (reference):
 
 - First Circle (Limbo/Minos?): Unbaptised and virtuous pagans who lived before Christ; their only punishment is an unfulfilled desire for God.
 
@@ -48,7 +50,7 @@ Minotaur chases you between rooms until you make it to next or previous floor?
 
 - Ninth Circle (Treachery): A frozen lake (Cocytus) divided into four regions for traitors to kin, country, guests, and benefactors, with Satan himself chewing on Judas, Brutus, and Cassius at the very centre.
 
-## Possible Room Types:
+### Possible Room Types:
 
 - a dimly-lit room full of barrels
 
@@ -88,6 +90,8 @@ Minotaur chases you between rooms until you make it to next or previous floor?
 
   - Check Player Stats
 
+  - Items
+
   - Flee
 
 - Damage Types:
@@ -99,6 +103,10 @@ Minotaur chases you between rooms until you make it to next or previous floor?
   - Lightning
 
   - Wind?
+
+  - Holy?
+
+  - Dark?
 
   - Mental?
 
@@ -116,12 +124,13 @@ Minotaur chases you between rooms until you make it to next or previous floor?
 
 - Armour:
 
-Different DMG Type Resistances and Weaknesses (% in one or more types)
-Can be found/picked up, enemies have set load-outs
+  - Different DMG Type Resistances and Weaknesses (% in one or more types)
+
+  - Can be found/picked up, enemies have set load-outs
 
   
 
-# Enemy Types:
+# Enemies:
 
 - Have **classes** (ranged/melee/self-destruct/support, with single-target/area-effect), **resistances** (elites/bosses and some unique grunts may have multiple) and **rankings** (grunt/elite/boss)
 
@@ -157,7 +166,7 @@ Dual-Hammer Guy</p></td>
 <tr>
 <td><p><strong>Floor 4</strong></p></td>
 <td><p>Mimics</p></td>
-<td></td>
+<td><p>Giants</p></td>
 <td><p>Plutus<br />
 Chrysus?</p></td>
 </tr>
@@ -194,6 +203,8 @@ Chimera</p></td>
 </tr>
 </tbody>
 </table>
+
+  
 
 |                   |                |
 |-------------------|----------------|
